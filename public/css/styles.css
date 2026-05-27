@@ -1,0 +1,125 @@
+@import "vars.css";
+@import "buttons.css";
+@import "reset.css";
+
+body {
+    font-family: Inter, sans-serif;
+    font-size:24px;
+    color: var(--Base-Black);
+    line-height:150%;
+    font-weight:400;
+}
+.none {
+    display:none;
+}
+
+.block-wrap {
+
+}
+
+a {
+    transition: all 0.4s;
+}
+
+a:hover {
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+textarea {
+    display:block;
+    width:100%;
+    border:1px solid var(--Gray-4);
+    background:var(--Base-White);
+    font-size:16px;
+    font-weight:500;
+    color:var(--Base-Gray);
+    border-radius:8px;
+    padding:12px 16px;
+    height:48px;
+}
+
+textarea {
+    height:123px;
+}
+
+.form__element-buttons {
+    margin-top:25px;
+}
+
+.form__element-buttons .btn {
+    width:100%;
+}
+
+.btn.send_form {
+    font-size:20px;
+    min-height:62px;
+}
+
+.field-form label {
+    font-size:16px;
+    font-weight:500;
+    cursor:pointer;
+    margin-bottom:2px;
+    display:inline-block;
+}
+
+.field-form {
+    margin-bottom:14px;
+}
+
+.field-form label .req {
+    color:var(--Base-Red);
+}
+
+.field-form-mess, .field-form-mess-send {
+    display: none;
+}
+
+.field-form-error input[type="text"],
+.field-form-error input[type="email"],
+.field-form-error input[type="date"],
+.field-form-error input[type="number"] {
+    border-color: var(--Base-Red);
+    background-color: var(--Red-light);
+}
+
+.field-form-error .field-form-mess,
+.form-error .field-form-mess-send,
+.form-sent .field-form-mess-send {
+    color: var(--Base-Red);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0.14px;
+    margin-top: 5px;
+    display: block;
+}
+
+.form-sent .field-form-mess-send {
+    color: var(--Base-Green);
+}
+
+.contact__form-wrap {
+    display:flex;
+    height:100vh;
+    align-items:center;
+    justify-content:center;
+    box-sizing:border-box;
+    padding:15px;
+}
+
+.contact__form-title {
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: -2px;
+    font-weight: 700;
+    color: var(--Base-Black);
+    margin-bottom: 25px;
+}
+
+.contact__form-wrap form {
+    width:500px;
+}

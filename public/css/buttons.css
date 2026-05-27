@@ -1,0 +1,29 @@
+.btn {
+    min-width:127px;
+    min-height:52px;
+    font-weight:500;
+    font-size:16px;
+    color:var(--Base-White);
+    text-align:center;
+    box-sizing:border-box;
+    padding:10px 10px;
+    display:inline-flex;
+    align-items:center;
+    justify-content: center;
+    background: var(--Base-Black);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    border-radius:8px;
+    line-height:normal;
+    transition: all 0.4s;
+}
+
+.btn:hover {
+    background:var(--Black-hover);
+}
+
+.btn:disabled, .btn:disabled:hover {
+    opacity:0.6;
+    background:var(--Black-hover);
+    cursor: not-allowed;
+}
+

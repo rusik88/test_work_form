@@ -1,0 +1,17 @@
+:root {
+    --Base-Black: #000000;
+    --Black-hover: #212121;
+
+    --Base-White: #ffffff;
+
+    --Base-Gray: #828282;
+    --Gray-1: #454545;
+    --Gray-2: #F7F7F7;
+    --Gray-3: #E6E6E6;
+    --Gray-4: #E0E0E0;
+
+    --Base-Red: #BB1F26;
+    --Red-light: #FFEFF0;
+
+    --Base-Green: #4AB86E;
+}
